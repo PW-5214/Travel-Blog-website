@@ -1,0 +1,32 @@
+{
+  "name": "travel-blog-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive travel blog website with gallery, blog posts, and contact features",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "travel",
+    "blog",
+    "responsive",
+    "website",
+    "html",
+    "css",
+    "javascript",
+    "gallery",
+    "portfolio"
+  ],
+  "author": "Travel Blogger",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/travel-blog-website.git"
+  },
+  "homepage": "https://travel-blog-website.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
